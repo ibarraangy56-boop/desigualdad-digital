@@ -1,0 +1,61 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg, #fde2f3, #e0f2fe);
+  padding: 20px;
+  text-align: center;
+}
+
+/* BOTONES GRANDES */
+.menu button {
+  padding: 18px;
+  font-size: 16px;
+  margin: 8px;
+  border-radius: 12px;
+  border: none;
+  background: #ec4899;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu button:hover {
+  background: #be185d;
+  transform: scale(1.05);
+}
+
+/* TARJETAS */
+.tarjeta {
+  background: white;
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: left;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.tarjeta img {
+  width: 130px;
+  display: block;
+  margin: 10px auto;
+}
+
+/* ANIMACIÓN */
+.aparecer {
+  animation: fade 0.5s;
+}
+
+@keyframes fade {
+  from { opacity:0; transform:translateY(20px); }
+  to { opacity:1; transform:translateY(0); }
+}
+
+/* MODO OSCURO */
+body.oscuro {
+  background: #111;
+  color: white;
+}
+
+body.oscuro .tarjeta {
+  background: #1f2937;
+}
